@@ -1,0 +1,52 @@
+name: Histrader
+
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+
+dependencies:
+  # Workflow engine
+  - python=3.11
+  - pip
+  - git
+  - openjdk=17
+  - nextflow=24.10.4
+  # Nextflow 24.10.4 runs `conda create --mkdir` for -profile conda;
+  # conda >=25.3 removed --mkdir. With this env active, Nextflow
+  # uses this conda (first on PATH) instead of the base install.
+  - conda<25.3
+
+  # Genomic command-line programs
+  - macs2=2.2.9.1
+  - bedtools=2.31.1
+  - samtools
+  - deeptools=3.5.6          # 4.x rejects HisTrader BED files (column 6 is not a strand)
+  - meme=5.5.8               # step 09 runs SEA with --text (some conda builds lack the HTML templates)
+  - ucsc-bedclip
+  - ucsc-bedgraphtobigwig
+
+  # Python analysis and plotting
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - pybigwig
+
+  # Compiled genomic Python deps: from Bioconda, not PyPI
+  - pyranges=0.1.4
+  - sorted_nearest=0.0.41
+
+  # Motif-enrichment plotting
+  - r-base=4.4
+  - r-tidyverse
+  - r-ggrepel
+
+  # Optional differential peak analysis for experiments with >=3 replicates
+  - bioconductor-diffbind
+  - bioconductor-deseq2
+
+  # HisTrader 1.1.0 (latest release; GitHub tag v1.1.0) from PyPI
+  - pip:
+      - histrader==1.1.0
