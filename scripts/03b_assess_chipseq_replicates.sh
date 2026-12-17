@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Assess H3K27ac replicate agreement before deciding whether to pool BAMs
-# (protocol steps 9-12).
+# (protocol steps 9-11).
 
 source resources/project.cfg
 
@@ -43,17 +43,7 @@ for CONDITION in "${TREAT_LABEL}" "${CTRL_LABEL}"; do
     --outFileCorMatrix "${OUT_DIR}/${CONDITION}.spearman_matrix.tsv" \
     --plotFile "${OUT_DIR}/${CONDITION}.spearman_heatmap.png"
 
-  "${CONDA_PREFIX}/bin/plotCorrelation" \
-    --corData "${OUT_DIR}/${CONDITION}.replicate_bins.npz" \
-    --corMethod pearson \
-    --skipZeros \
-    --whatToPlot scatterplot \
-    --plotTitle "${CONDITION} replicate signal agreement" \
-    --outFileCorMatrix "${OUT_DIR}/${CONDITION}.pearson_matrix.tsv" \
-    --plotFile "${OUT_DIR}/${CONDITION}.pearson_scatter.png"
 done
 
-"${CONDA_PREFIX}/bin/python" scripts/03b_plot_replicate_correlations.py
-
 echo "Correlation results are in results/01b_replicate_correlation/"
-echo "Set REPLICATE_MODE=merge or REPLICATE_MODE=keep in resources/project.cfg before steps 13-18."
+echo "Set REPLICATE_MODE=merge or REPLICATE_MODE=keep in resources/project.cfg before steps 12-17."

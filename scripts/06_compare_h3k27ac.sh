@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Classify regions as gained, lost, or shared using PEAK_COMPARISON_METHOD in
-# project.cfg: intersect (genomic overlap) or diffbind (protocol steps 26-30).
+# project.cfg: intersect (genomic overlap) or diffbind (protocol steps 22-26).
 
 source resources/project.cfg
 
@@ -12,7 +12,7 @@ TREAT_PEAKS="${PEAK_DIR}/${ANTIBODY}_${TREAT_LABEL}.condition.peaks.bed"
 CTRL_PEAKS="${PEAK_DIR}/${ANTIBODY}_${CTRL_LABEL}.condition.peaks.bed"
 
 if [ ! -s "${TREAT_PEAKS}" ] || [ ! -s "${CTRL_PEAKS}" ]; then
-  echo "Condition-level peak files are missing; complete steps 13-18 first" >&2
+  echo "Condition-level peak files are missing; complete steps 12-17 first" >&2
   exit 1
 fi
 

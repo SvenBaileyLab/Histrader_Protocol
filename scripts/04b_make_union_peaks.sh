@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Option B (REPLICATE_MODE=keep), protocol step 17: build union peaks and a
+# Option B (REPLICATE_MODE=keep), protocol step 16: build union peaks and a
 # mean SPMR bigWig per condition from the per-replicate MACS2 output.
 
 source resources/project.cfg

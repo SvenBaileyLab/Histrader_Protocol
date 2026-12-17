@@ -116,12 +116,4 @@ write.table(
   quote = FALSE, row.names = FALSE
 )
 
-pdf(file.path(out_dir, "diffbind_PCA.pdf"), width = 7, height = 6)
-dba.plotPCA(db, attributes = DBA_CONDITION, label = DBA_ID)
-dev.off()
-
-pdf(file.path(out_dir, "diffbind_sample_correlation.pdf"), width = 7, height = 7)
-plot(db)
-dev.off()
-
 print(summary)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Optional: peak count, mean width, mapped reads, and FRiP for one sample.
 
-Example (after steps 13-18, REPLICATE_MODE=merge):
+Example (after steps 12-17, REPLICATE_MODE=merge):
   python scripts/optional/04_peak_qc.py --sample H3K27ac_DHT \
     --peaks results/02_macs2/H3K27ac_DHT.condition.peaks.bed \
     --bam results/01_nfcore_chipseq/bwa/condition_merged/H3K27ac_DHT.merged.bam \

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Run HisTrader twice per condition on the condition-level signal and peaks
-# from steps 13-18 (protocol steps 19-22). Optionally pass one condition label
+# from steps 12-17 (protocol steps 18-21). Optionally pass one condition label
 # to process only that condition.
 
 source resources/project.cfg
@@ -26,7 +26,7 @@ for CONDITION in "${CONDITIONS[@]}"; do
   PREFIX="${ANTIBODY}_${CONDITION}"
 
   if [ ! -s "${SIGNAL}" ] || [ ! -s "${PEAKS}" ]; then
-    echo "Missing condition-level signal or peaks for ${CONDITION}; complete steps 13-18 first" >&2
+    echo "Missing condition-level signal or peaks for ${CONDITION}; complete steps 12-17 first" >&2
     exit 1
   fi
 

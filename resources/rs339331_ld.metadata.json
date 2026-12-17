@@ -1,0 +1,14 @@
+{
+  "file": "rs339331_ld.tsv",
+  "sha256": "8eb7ed21860e875a9dc5bdeb85e9d3f8018c04b53166ced2e8ae6cc0ac2f3012",
+  "assembly": "hg38",
+  "lead_variant": "rs339331",
+  "lead_position_1based": "chr6:116888889",
+  "source": "Ensembl (as identified in supplied table)",
+  "population": null,
+  "ensembl_release": null,
+  "export_date": null,
+  "export_url": null,
+  "notes": "Supplied LD-linked variant table; not a statistical credible set. The manuscript specifies GBR, but the export does not encode population, release or download date. Confirm these provenance fields with the original export.",
+  "manuscript_population": "GBR"
+}

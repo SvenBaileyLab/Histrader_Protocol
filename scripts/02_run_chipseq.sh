@@ -10,7 +10,7 @@ export PATH="$HOME/.nextflow/assets/nf-core/chipseq/bin:$PATH"
 
 # The example has no input/IgG library, so nf-core is used for trimming,
 # alignment, filtering, coverage tracks, and MultiQC. Broad peaks and the
-# HisTrader input signal are made in steps 13-18 (04_call_h3k27ac_peaks.sh).
+# HisTrader input signal are made in steps 12-17 (04_call_h3k27ac_peaks.sh).
 time "${CONDA_PREFIX}/bin/nextflow" run nf-core/chipseq -r 2.1.0 \
   -profile conda \
   -c resources/nextflow.config \

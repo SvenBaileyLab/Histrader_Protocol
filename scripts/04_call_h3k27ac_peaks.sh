@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Call broad peaks and build SPMR signal tracks using REPLICATE_MODE in
-# project.cfg (protocol steps 13-18).
+# project.cfg (protocol steps 12-17).
 
 source resources/project.cfg
 

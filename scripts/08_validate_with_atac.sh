@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Validate HisTrader NFRs with ATAC-seq (protocol steps 39-45; Figure 3).
+# Validate HisTrader NFRs with ATAC-seq (protocol steps 33-38).
 #
 #   recovery:  of the reproducible ATAC peaks inside H3K27ac peaks, the
 #              fraction that overlap at least one NFR
@@ -13,7 +13,6 @@ source resources/project.cfg
 N="${RESULTS}/05_nfr_sets"
 OUT="${RESULTS}/06b_atac_validation"; mkdir -p "${OUT}"
 BEDTOOLS="${CONDA_PREFIX}/bin/bedtools"
-COMPUTE_MATRIX="${CONDA_PREFIX}/bin/computeMatrix"
 
 # --- reproducible ATAC peaks and summits per condition ------------------
 ATAC_REP="${RESULTS}/01b_nfcore_atacseq/bwa/merged_library/macs2/narrow_peak"
@@ -85,20 +84,6 @@ for COND in "${CTRL_LABEL}" "${TREAT_LABEL}"; do
       'BEGIN{OFS="\t"; printf "%s\t%d\t%d\t%.4f\n", c,t,s,(t?s/t:0)}'
 done
 } | tee "${OUT}/nfr_atac_support.tsv" | column -t
-
-# --- H3K27ac and ATAC-seq signal centred on the NFRs (Figure 3) ----------
-# H3K27ac should dip where ATAC-seq signal peaks.
-ATAC_BW="${RESULTS}/01b_nfcore_atacseq/bwa/merged_replicate/bigwig/ATAC_${TREAT_LABEL}.mRp.clN.bigWig"
-K27_BW="${RESULTS}/02_macs2/${ANTIBODY}_${TREAT_LABEL}.condition.spmr.bw"
-
-"${COMPUTE_MATRIX}" reference-point --referencePoint center \
-  -S "${K27_BW}" "${ATAC_BW}" \
-  -R "${N}/nfr.gained.bed" "${N}/nfr.background.bed" \
-  -b 2000 -a 2000 --binSize 25 --missingDataAsZero \
-  -p "${THREADS}" \
-  -o "${OUT}/nfr_k27_vs_atac.matrix.gz"
-
-"${CONDA_PREFIX}/bin/python" scripts/08_plot_atac_validation.py
 
 # --- median NFR-to-summit distance --------------------------------------
 # bedtools closest reports -1 when a chromosome has no ATAC summit.

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Treated-specific versus shared max-valley NFRs + SEA motif enrichment
-# (protocol steps 46-52).
+# (protocol steps 39-45).
 #
-# Universe:   max-valley NFRs of the treated condition (steps 31-38).
+# Universe:   max-valley NFRs of the treated condition (steps 27-32).
 # Foreground: treated NFRs with no genomic overlap with any control max-valley
 #             NFR (file prefix DHT_specific).
 # Background: treated NFRs that overlap a control max-valley NFR (file prefix
@@ -13,6 +13,8 @@
 # SEA receives fixed 200-bp windows centred on each valley so sequence length
 # cannot explain enrichment. The complete JASPAR vertebrate database is tested
 # without specifying or prioritizing a target motif.
+set -euo pipefail
+
 source resources/project.cfg
 
 IN="${RESULTS}/05_nfr_sets"
@@ -23,7 +25,7 @@ mkdir -p "${OUT}"
 DHT="${IN}/${TREAT_LABEL}.maxvalley.nfr.condition.bed"
 VEH="${IN}/${CTRL_LABEL}.maxvalley.nfr.condition.bed"
 [[ -s "${DHT}" && -s "${VEH}" ]] || {
-  echo "FATAL: condition-level max-valley inputs are missing; complete steps 31-38 first" >&2
+  echo "FATAL: condition-level max-valley inputs are missing; complete steps 27-32 first" >&2
   exit 1
 }
 [[ -s "${GENOME_FA}" && -s "${CHROM_SIZES}" && -s "${JASPAR_MEME}" ]] || {
@@ -89,7 +91,7 @@ sea --p "${OUT}/DHT_specific.center200.fa" \
     --n "${OUT}/DHT_vehicle_shared.center200.fa" \
     --m "${JASPAR_MEME}" \
     --align center --thresh "${SEA_EVALUE}" \
-    --text "${SEA_OUT}"
+    --oc "${SEA_OUT}"
 
 SEA_TSV="${SEA_OUT}/sea.tsv"
 [[ -s "${SEA_TSV}" ]] || { echo "FATAL: SEA did not create ${SEA_TSV}" >&2; exit 1; }

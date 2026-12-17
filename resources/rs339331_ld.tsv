@@ -1,0 +1,625 @@
+Variation ID	Location	Distance from rs339331	Consequence Type	r2	D'	Phenotypes	GWAS_Trait_Category	Source
+rs339331	6:116888889-116888889	0	intron_variant	undefined	undefined	Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate-specific antigen levels;	GWAS Catalog trait	Ensembl
+rs9374626	6:116912336-116912336	23447	intron_variant	0.155611	0.999951		No trait reported	Ensembl
+rs12211764	6:116816998-116816998	-71891	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs1761881	6:116937181-116937181	48292	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs684578	6:116762329-116762329	-126560	intron_variant	0.206354	0.818337		No trait reported	Ensembl
+rs34272842	6:116907128-116907134	18239	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs11282512	6:116943390-116943389	54501	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs602797	6:116878488-116878488	-10401	intron_variant	0.155611	0.999951		No trait reported	Ensembl
+rs3907920	6:116888547-116888547	-342	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs17210773	6:116950326-116950326	61437	intergenic_variant	0.111900	0.999971		No trait reported	Ensembl
+rs1741673	6:116958932-116958932	70043	intergenic_variant	0.097796	0.999868		No trait reported	Ensembl
+rs1761834	6:116958822-116958822	69933	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs2750416	6:116938386-116938386	49497	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs77733947	6:117121746-117121746	232857	intergenic_variant	0.113723	0.852252		No trait reported	Ensembl
+rs5879398	6:116946740-116946741	57851	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs4529325	6:116813180-116813180	-75709	intron_variant	0.213289	0.822709		No trait reported	Ensembl
+rs339368	6:116853686-116853686	-35203	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs654380	6:116773179-116773179	-115710	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs614924	6:116779542-116779542	-109347	regulatory_region_variant	0.721173	0.935951		No trait reported	Ensembl
+rs9489024	6:116719100-116719100	-169789	intron_variant	0.050972	0.466128		No trait reported	Ensembl
+rs66806850	6:116799212-116799212	-89677	intron_variant	0.173317	0.999968		No trait reported	Ensembl
+rs1575111	6:116849172-116849172	-39717	intergenic_variant	0.275145	0.999977		No trait reported	Ensembl
+rs1741674	6:116957444-116957444	68555	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1761874	6:116942146-116942146	53257	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs645745	6:116930500-116930500	41611	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs59134484	6:116934503-116934518	45614	intergenic_variant	0.365780	0.620935		No trait reported	Ensembl
+rs67252033	6:116843916-116843917	-44973	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs339352	6:116881243-116881243	-7646	intron_variant	0.155611	0.999951		No trait reported	Ensembl
+rs2353358	6:116952136-116952136	63247	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs143357	6:116852414-116852414	-36475	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs185775255	6:116787088-116787088	-101801	intergenic_variant	0.068756	1.000000		No trait reported	Ensembl
+rs587637	6:116781012-116781012	-107877	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs551104	6:116777842-116777842	-111047	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs636872	6:116766781-116766781	-122108	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs2353851	6:117135670-117135670	246781	intron_variant	0.093007	0.331299		No trait reported	Ensembl
+rs1358793	6:116908430-116908430	19541	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs1741692	6:116946201-116946201	57312	intergenic_variant	0.097796	0.999868		No trait reported	Ensembl
+rs138258792	6:116646970-116646970	-241919	intron_variant	0.054696	0.999998		No trait reported	Ensembl
+rs603540	6:116763083-116763083	-125806	intron_variant	0.192888	0.692759		No trait reported	Ensembl
+rs1853080	6:116874994-116874994	-13895	intergenic_variant	0.213289	0.822709		No trait reported	Ensembl
+rs9320586	6:116923734-116923734	34845	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs783652	6:116961157-116961157	72268	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1334658	6:116948931-116948931	60042	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs117640632	6:116653376-116653376	-235513	intron_variant	0.054696	0.999998		No trait reported	Ensembl
+rs590572	6:116763598-116763598	-125291	intron_variant	0.192888	0.692759		No trait reported	Ensembl
+rs339319	6:116867572-116867572	-21317	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs673068	6:116769170-116769170	-119719	intergenic_variant	0.192888	0.692759		No trait reported	Ensembl
+rs1398403	6:116801483-116801483	-87406	intron_variant	0.213289	0.822709		No trait reported	Ensembl
+rs72962089	6:116760687-116760687	-128202	intron_variant	0.054692	0.999964		No trait reported	Ensembl
+rs548101	6:116762557-116762557	-126332	intron_variant	0.206354	0.818337		No trait reported	Ensembl
+rs9374623	6:116806149-116806149	-82740	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs9372470	6:116903564-116903564	14675	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs11755025	6:116707940-116707940	-180949	intron_variant	0.054696	0.999998		No trait reported	Ensembl
+rs97457	6:116859718-116859718	-29171	intergenic_variant	0.519172	0.868189		No trait reported	Ensembl
+rs2307839	6:116772392-116772395	-116497	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs1741655	6:116942670-116942670	53781	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1413739	6:116948497-116948497	59608	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1334660	6:116948726-116948726	59837	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1741657	6:116941287-116941287	52398	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs71272371	6:116784192-116784197	-104697	intergenic_variant	0.724677	0.966337		No trait reported	Ensembl
+rs1321373	6:116960690-116960690	71801	intergenic_variant	0.142105	0.581686		No trait reported	Ensembl
+rs2145173	6:116909176-116909176	20287	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs7767388	6:116856065-116856065	-32824	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs62424444	6:116776551-116776551	-112338	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs12193287	6:117095903-117095903	207014	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs675811	6:116928395-116928395	39506	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs139880044	6:117020989-117020996	132100	intergenic_variant	0.387570	0.999996		No trait reported	Ensembl
+rs643031	6:116773390-116773390	-115499	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs1334662	6:116946805-116946805	57916	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs72955425	6:117137197-117137197	248308	intron_variant	0.151491	0.585084		No trait reported	Ensembl
+rs633898	6:116933664-116933664	44775	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs11153642	6:116965461-116965461	76572	intergenic_variant	0.423979	0.999999		No trait reported	Ensembl
+rs339305	6:116855594-116855594	-33295	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs662657	6:116937037-116937037	48148	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs35820076	6:116805622-116805622	-83267	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs4946202	6:116905911-116905911	17022	intron_variant	0.155611	0.999951		No trait reported	Ensembl
+rs1413734	6:116955671-116955671	66782	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs2353359	6:116960239-116960239	71350	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs339350	6:116900023-116900023	11134	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs555627892	6:116957612-116957612	68723	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs77575032	6:116795357-116795357	-93532	intron_variant	0.111902	0.999980		No trait reported	Ensembl
+rs339309	6:116857166-116857166	-31723	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs625821	6:116930332-116930332	41443	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs147418628	6:116835246-116835256	-53643	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs1761876	6:116942095-116942095	53206	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs12205878	6:117086620-117086620	197731	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs339341	6:116894508-116894508	5619	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs6919622	6:116796143-116796143	-92746	intron_variant	0.173317	0.999968		No trait reported	Ensembl
+rs2498922	6:117099763-117099763	210874	intergenic_variant	0.170908	0.664054		No trait reported	GWAS
+rs1398405	6:116860985-116860985	-27904	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs2210714	6:116951026-116951026	62137	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1618412	6:116946395-116946395	57506	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs35565998	6:116818306-116818306	-70583	intron_variant	0.206354	0.818337		No trait reported	Ensembl
+rs1761859	6:116947663-116947663	58774	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs678230	6:116936632-116936632	47743	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs111983055	6:117032562-117032562	143673	intergenic_variant	0.056429	0.999440		No trait reported	Ensembl
+rs1321364	6:116943044-116943044	54155	intergenic_variant	0.053549	0.999621		No trait reported	Ensembl
+rs143356	6:116852455-116852455	-36434	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs339320	6:116870086-116870086	-18803	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs9320588	6:116939272-116939272	50383	intergenic_variant	0.294570	0.999994		No trait reported	Ensembl
+rs783645	6:116965540-116965540	76651	intergenic_variant	0.101257	0.999760		No trait reported	Ensembl
+rs1761841	6:116954482-116954482	65593	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs339359	6:116839530-116839530	-49359	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs1413733	6:116955683-116955683	66794	intergenic_variant	0.097796	0.999868		No trait reported	Ensembl
+rs35853302	6:116827096-116827096	-61793	intron_variant	0.550290	0.957556		No trait reported	Ensembl
+rs339306	6:116855811-116855811	-33078	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs339300	6:116901066-116901066	12177	intron_variant	0.642313	0.999995		No trait reported	Ensembl
+rs679332	6:116935593-116935593	46704	intergenic_variant	0.090974	0.999891		No trait reported	Ensembl
+rs71642289	6:116844867-116844873	-44022	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs11309324	6:116944895-116944896	56006	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs62424447	6:116780593-116780593	-108296	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs34354330	6:117060971-117060971	172082	intergenic_variant	0.111900	0.999971		No trait reported	Ensembl
+rs170951	6:116898908-116898908	10019	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs1084883	6:116639560-116639560	-249329	intron_variant	0.081056	0.999791		No trait reported	Ensembl
+rs62426564	6:116855994-116855994	-32895	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs118074655	6:116832081-116832081	-56808	intergenic_variant	0.126616	0.999977		No trait reported	Ensembl
+rs12529252	6:116781962-116781962	-106927	intergenic_variant	0.300486	0.999995		No trait reported	Ensembl
+rs1413732	6:116955779-116955779	66890	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs112561851	6:116835009-116835021	-53880	intergenic_variant	0.818504	0.942227		No trait reported	Ensembl
+rs1761860	6:116945826-116945826	56937	regulatory_region_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1631199	6:116938510-116938510	49621	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs1761846	6:116951720-116951720	62831	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs13218371	6:116942402-116942402	53513	intergenic_variant	0.234594	0.999989		No trait reported	Ensembl
+rs339362	6:116844207-116844207	-44682	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs339316	6:116866015-116866015	-22874	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs601200	6:116780311-116780311	-108578	intergenic_variant	0.406064	0.851344		No trait reported	Ensembl
+rs144914956	6:117135958-117135958	247069	intron_variant	0.054696	0.999998		No trait reported	Ensembl
+rs471640	6:116776805-116776805	-112084	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs200688589	6:117114251-117114251	225362	intergenic_variant	0.170908	0.664054		No trait reported	Ensembl
+rs673906	6:116926251-116926251	37362	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs5879401	6:116950294-116950297	61405	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs12212633	6:117100992-117100992	212103	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs111245408	6:117052389-117052389	163500	intergenic_variant	0.126621	0.999995		No trait reported	Ensembl
+rs339307	6:116856177-116856177	-32712	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs1606365	6:116810880-116810880	-78009	intron_variant	0.068468	0.999945		No trait reported	Ensembl
+rs10456909	6:117081701-117081701	192812	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs11759774	6:116824133-116824133	-64756	intron_variant	0.173317	0.999968		No trait reported	Ensembl
+rs584917	6:116934932-116934932	46043	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs12527943	6:116868918-116868918	-19971	intergenic_variant	0.068756	1.000000		No trait reported	Ensembl
+rs2750417	6:116938028-116938028	49139	intergenic_variant	1.000000	1.000000		No trait reported	GWAS
+rs339314	6:116861515-116861515	-27374	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs966900	6:116949525-116949525	60636	intergenic_variant	0.142105	0.581686		No trait reported	Ensembl
+rs10706356	6:116901819-116901821	12930	intron_variant	0.642313	0.999995		No trait reported	Ensembl
+rs12204228	6:117113895-117113895	225006	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs5024232	6:116947317-116947317	58428	intergenic_variant	0.600153	0.999999		No trait reported	Ensembl
+rs145930530	6:117000553-117000553	111664	intergenic_variant	0.054692	0.999962		No trait reported	Ensembl
+rs16849	6:116950071-116950071	61182	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs571296	6:116771395-116771395	-117494	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs1334654	6:116950522-116950522	61633	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1334653	6:116956590-116956590	67701	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1741671	6:116949115-116949115	60226	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1413740	6:116947014-116947014	58125	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs648147	6:116759969-116759969	-128920	intron_variant	0.055027	0.361968		No trait reported	Ensembl
+rs573837	6:117028830-117028830	139941	intergenic_variant	0.161553	0.916876		No trait reported	Ensembl
+rs631642	6:116933119-116933119	44230	intergenic_variant	0.592329	0.960316		No trait reported	Ensembl
+rs638473	6:116878660-116878660	-10229	intron_variant	0.074065	0.999907		No trait reported	Ensembl
+rs2203192	6:116812961-116812961	-75928	intron_variant	0.844650	0.970531		No trait reported	Ensembl
+rs9400970	6:116910453-116910453	21564	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs12662200	6:116968713-116968713	79824	intergenic_variant	0.161553	0.916876		No trait reported	Ensembl
+rs1074469	6:116905082-116905082	16193	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs2175622	6:116828504-116828504	-60385	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs200621580	6:117037433-117037440	148544	intergenic_variant	0.126621	0.999995		No trait reported	Ensembl
+rs6927262	6:116913354-116913354	24465	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs12191775	6:117132357-117132357	243468	intron_variant	0.151491	0.585084		No trait reported	Ensembl
+rs339318	6:116866747-116866747	-22142	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs1413742	6:116946907-116946907	58018	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs633420	6:116760983-116760983	-127906	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs35606812	6:116863909-116863909	-24980	intergenic_variant	0.216387	0.900004		No trait reported	Ensembl
+rs113225734	6:117095737-117095737	206848	intergenic_variant	0.141509	0.999998		No trait reported	Ensembl
+rs2274911	6:116809541-116809541	-79348	missense_variant	0.844650	0.970531		No trait reported	Ensembl
+rs558794025	6:116912848-116912849	23959	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs35708704	6:116987395-116987405	98506	intergenic_variant	0.108187	0.845421		No trait reported	Ensembl
+rs687989	6:116768192-116768192	-120697	intergenic_variant	0.192888	0.692759		No trait reported	Ensembl
+rs1741677	6:116955909-116955909	67020	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs2750419	6:116978506-116978506	89617	intergenic_variant	0.057382	0.386250		No trait reported	Ensembl
+rs6568967	6:116909558-116909558	20669	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs113715179	6:116851335-116851335	-37554	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs1761877	6:116940202-116940202	51313	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs13212970	6:117095893-117095893	207004	intergenic_variant	0.062096	0.744911		No trait reported	Ensembl
+rs12191996	6:117098843-117098843	209954	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs1321369	6:116897316-116897316	8427	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs145749314	6:117064463-117064463	175574	intergenic_variant	0.068755	0.999996		No trait reported	Ensembl
+rs11383139	6:116862283-116862297	-26606	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs6926453	6:117051949-117051949	163060	intergenic_variant	0.067907	0.469445		No trait reported	Ensembl
+rs72953674	6:117110269-117110269	221380	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs5879395	6:116933301-116933305	44412	intergenic_variant	0.308136	0.999994		No trait reported	Ensembl
+rs677383	6:116936482-116936482	47593	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs339358	6:116838847-116838847	-50042	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs12215775	6:116997284-116997284	108395	intergenic_variant	0.369711	0.999993		No trait reported	Ensembl
+rs1741680	6:116955236-116955236	66347	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs12194678	6:117080829-117080829	191940	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs144513779	6:116854268-116854280	-34621	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs1970175	6:116951184-116951184	62295	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs12209024	6:116820434-116820434	-68455	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs1761878	6:116940180-116940180	51291	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs113302158	6:117115535-117115535	226646	intergenic_variant	0.141509	0.999998		No trait reported	Ensembl
+rs11753705	6:116828709-116828709	-60180	intron_variant	0.173317	0.999968		No trait reported	Ensembl
+rs183814386	6:117096401-117096401	207512	intergenic_variant	0.068755	0.999996		No trait reported	Ensembl
+rs7740481	6:116828144-116828144	-60745	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs641338	6:116765102-116765102	-123787	intron_variant	0.172961	0.648830		No trait reported	Ensembl
+rs339313	6:116858338-116858338	-30551	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs11756449	6:116907178-116907178	18289	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs339343	6:116896219-116896219	7330	intron_variant	0.642313	0.999995		No trait reported	Ensembl
+rs605738	6:116769179-116769179	-119710	intergenic_variant	0.192888	0.692759		No trait reported	Ensembl
+rs1996051	6:116871736-116871736	-17153	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs113768567	6:117113834-117113834	224945	intergenic_variant	0.113723	0.852252		No trait reported	Ensembl
+rs28793336	6:117100837-117100837	211948	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs587771	6:116784356-116784356	-104533	intergenic_variant	0.529903	0.956237		No trait reported	Ensembl
+rs5879400	6:116948542-116948550	59653	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs12212792	6:117071194-117071194	182305	intergenic_variant	0.116043	0.863513		No trait reported	Ensembl
+rs614922	6:116779545-116779545	-109344	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs1761847	6:116951453-116951453	62564	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs615199	6:116792490-116792490	-96399	synonymous_variant	0.134661	0.893170		No trait reported	Ensembl
+rs1567700	6:116771729-116771729	-117160	intergenic_variant	0.074692	0.999944		No trait reported	Ensembl
+rs339329	6:116887763-116887763	-1126	intron_variant	0.050699	0.999768		No trait reported	Ensembl
+rs993394	6:116795980-116795980	-92909	intron_variant	0.134661	0.893170		No trait reported	Ensembl
+rs10499081	6:117117604-117117604	228715	intergenic_variant	0.062096	0.744911		No trait reported	Ensembl
+rs627551	6:116930724-116930724	41835	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1761879	6:116939067-116939067	50178	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs594940	6:116769195-116769195	-119694	intergenic_variant	0.192888	0.692759		No trait reported	Ensembl
+rs339315	6:116862444-116862444	-26445	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs1761844	6:116953681-116953681	64792	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs2782298	6:116937939-116937939	49050	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs339335	6:116892832-116892832	3943	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs612778	6:116773411-116773411	-115478	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs1360755	6:116953067-116953067	64178	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs610979	6:116929352-116929352	40463	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs339365	6:116851055-116851055	-37834	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs35960019	6:116932962-116932962	44073	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs621486	6:116767980-116767980	-120909	intergenic_variant	0.192888	0.692759		No trait reported	Ensembl
+rs35937022	6:116793127-116793127	-95762	missense_variant	0.168785	0.999957		No trait reported	Ensembl
+rs168128	6:116845702-116845702	-43187	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs7756659	6:117097200-117097200	208311	intergenic_variant	0.059023	0.379025		No trait reported	Ensembl
+rs1321368	6:116917317-116917317	28428	intron_variant	0.155611	0.999951		No trait reported	Ensembl
+rs1512658	6:116801332-116801332	-87557	intron_variant	0.844650	0.970531		No trait reported	Ensembl
+rs617426	6:116932271-116932271	43382	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs9320585	6:116923693-116923693	34804	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1413738	6:116949170-116949170	60281	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs12215724	6:117112667-117112667	223778	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs62424435	6:116763079-116763079	-125810	intron_variant	0.054695	0.999996		No trait reported	Ensembl
+rs1413731	6:116956057-116956057	67168	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs199516529	6:117098752-117098754	209863	intergenic_variant	0.116043	0.863513		No trait reported	Ensembl
+rs1618384	6:116953048-116953048	64159	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1334659	6:116948887-116948887	59998	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1406986	6:116957126-116957126	68237	intergenic_variant	0.097796	0.999868		No trait reported	Ensembl
+rs339346	6:116897530-116897530	8641	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs645522	6:116709535-116709535	-179354	intron_variant	0.074663	0.999750		No trait reported	Ensembl
+rs706939	6:116963854-116963854	74965	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs7755339	6:116954331-116954331	65442	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1413736	6:116949652-116949652	60763	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs66473821	6:116837939-116837939	-50950	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs671225	6:116762998-116762998	-125891	intron_variant	0.206354	0.818337		No trait reported	Ensembl
+rs684023	6:116771145-116771145	-117744	intergenic_variant	0.192888	0.692759		No trait reported	Ensembl
+rs1996050	6:116871680-116871680	-17209	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs339348	6:116899090-116899090	10201	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs2782299	6:116938098-116938098	49209	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs28360548	6:116809381-116809381	-79508	missense_variant	0.207110	0.999965		No trait reported	Ensembl
+rs984258	6:116947074-116947074	58185	intergenic_variant	0.142105	0.581686		No trait reported	Ensembl
+rs13209533	6:116852311-116852311	-36578	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs146102994	6:116813572-116813572	-75317	intron_variant	0.173317	0.999968		No trait reported	Ensembl
+rs17207882	6:116911691-116911691	22802	intron_variant	0.134948	0.999988		No trait reported	Ensembl
+rs1741656	6:116942195-116942195	53306	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs675784	6:116928411-116928411	39522	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs675266	6:116926552-116926552	37663	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1761864	6:116945069-116945069	56180	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1606366	6:116811275-116811275	-77614	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs339361	6:116841352-116841352	-47537	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs1321370	6:116897192-116897192	8303	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs1761845	6:116953582-116953582	64693	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs143295846	6:116800265-116800283	-88624	intron_variant	0.844650	0.970531		No trait reported	Ensembl
+rs3073158	6:116930281-116930287	41392	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs72967912	6:116948410-116948410	59521	intergenic_variant	0.300486	0.999995		No trait reported	Ensembl
+rs6924002	6:116793060-116793060	-95829	synonymous_variant	0.134661	0.893170		No trait reported	Ensembl
+rs5024231	6:116947319-116947319	58430	intergenic_variant	0.600153	0.999999		No trait reported	Ensembl
+rs1413737	6:116949248-116949248	60359	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs35974852	6:116908795-116908795	19906	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs339302	6:116903478-116903478	14589	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs5879394	6:116917339-116917353	28450	intron_variant	0.531854	0.963401		No trait reported	Ensembl
+rs540136	6:116772482-116772482	-116407	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs138294836	6:117027977-117027977	139088	intergenic_variant	0.068756	1.000000		No trait reported	Ensembl
+rs34964616	6:116878901-116878904	-9988	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs11153641	6:116906121-116906121	17232	intron_variant	0.159941	0.999972		No trait reported	Ensembl
+rs6913428	6:117049437-117049437	160548	intergenic_variant	0.387570	0.999996		No trait reported	Ensembl
+rs615850	6:116779311-116779311	-109578	intergenic_variant	0.671402	0.877539		No trait reported	Ensembl
+rs34715737	6:116906861-116906873	17972	intron_variant	0.138747	0.581123		No trait reported	Ensembl
+rs142558246	6:116775453-116775453	-113436	intergenic_variant	0.605091	0.799105		No trait reported	Ensembl
+rs5024233	6:116947315-116947315	58426	intergenic_variant	0.600153	0.999999		No trait reported	GWAS
+rs6929458	6:116890653-116890653	1764	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs645426	6:116788066-116788066	-100823	intergenic_variant	0.429370	0.855877		No trait reported	Ensembl
+rs67768008	6:116876679-116876679	-12210	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs9398450	6:117138091-117138091	249202	intron_variant	0.075191	0.832780		No trait reported	Ensembl
+rs12201923	6:116908689-116908689	19800	intron_variant	0.267140	0.999997		No trait reported	Ensembl
+rs1761862	6:116945625-116945625	56736	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs41306045	6:116762009-116762009	-126880	missense_variant	0.054695	0.999996		No trait reported	Ensembl
+rs339333	6:116890646-116890646	1757	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs13216434	6:116924064-116924064	35175	intron_variant	0.234594	0.999989		No trait reported	Ensembl
+rs339324	6:116873861-116873861	-15028	intergenic_variant	0.133785	0.823925		No trait reported	Ensembl
+rs339356	6:116876215-116876215	-12674	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs675233	6:116926529-116926529	37640	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs783644	6:116965776-116965776	76887	intergenic_variant	0.600153	0.999998		No trait reported	Ensembl
+rs62424441	6:116774656-116774656	-114233	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs72953634	6:117074568-117074568	185679	intergenic_variant	0.053549	0.999621		No trait reported	Ensembl
+rs682747	6:116762710-116762710	-126179	intron_variant	0.192888	0.692759		No trait reported	Ensembl
+rs34566335	6:116798240-116798240	-90649	intron_variant	0.844650	0.970531		No trait reported	Ensembl
+rs79938807	6:116841712-116841712	-47177	intergenic_variant	0.111902	0.999980		No trait reported	Ensembl
+rs149460145	6:116950770-116950773	61881	intergenic_variant	0.142105	0.581686		No trait reported	Ensembl
+rs1334661	6:116947275-116947275	58386	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs632159	6:116933273-116933273	44384	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1512655	6:116795264-116795264	-93625	intron_variant	0.844650	0.970531		No trait reported	Ensembl
+rs6149769	6:116960518-116960522	71629	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs339355	6:116875340-116875340	-13549	intergenic_variant	0.213289	0.822709		No trait reported	Ensembl
+rs72953657	6:117091852-117091852	202963	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs72951735	6:116988653-116988653	99764	intergenic_variant	0.082975	0.999991		No trait reported	Ensembl
+rs616347	6:116932474-116932474	43585	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1334669	6:116942442-116942442	53553	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs6938235	6:116826783-116826783	-62106	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs1741682	6:116954273-116954273	65384	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs339311	6:116857238-116857238	-31651	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs71272370	6:116828389-116828396	-60500	intron_variant	0.173317	0.999968		No trait reported	Ensembl
+rs148441192	6:116775450-116775450	-113439	intergenic_variant	0.605091	0.799105		No trait reported	Ensembl
+rs1321367	6:116917505-116917505	28616	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs144496796	6:116775448-116775448	-113441	intergenic_variant	0.605091	0.799105		No trait reported	Ensembl
+rs36096291	6:117011710-117011718	122821	intergenic_variant	0.161553	0.916876		No trait reported	Ensembl
+rs1334666	6:116943962-116943962	55073	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1632019	6:116938417-116938417	49528	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs339337	6:116893512-116893512	4623	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs783643	6:116966537-116966537	77648	intergenic_variant	0.057382	0.386250		No trait reported	Ensembl
+rs149227434	6:116781843-116781843	-107046	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs1413741	6:116946920-116946920	58031	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs11753426	6:116816378-116816378	-72511	intron_variant	0.173317	0.999968		No trait reported	Ensembl
+rs472733	6:116776625-116776625	-112264	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs34050898	6:116846033-116846033	-42856	intergenic_variant	0.275145	0.999977		No trait reported	Ensembl
+rs1508301	6:117125528-117125528	236639	intergenic_variant	0.151491	0.585084		No trait reported	Ensembl
+rs585957	6:116790545-116790545	-98344	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs35254654	6:116954668-116954668	65779	intergenic_variant	0.234594	0.999989		No trait reported	Ensembl
+rs35238925	6:116995662-116995662	106773	intergenic_variant	0.161553	0.916876		No trait reported	Ensembl
+rs5879393	6:116909631-116909636	20742	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs1741662	6:116939793-116939793	50904	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs784052	6:116775439-116775439	-113450	intergenic_variant	0.605091	0.799105		No trait reported	Ensembl
+rs7761872	6:116797273-116797273	-91616	intron_variant	0.134661	0.893170		No trait reported	Ensembl
+rs1761843	6:116954048-116954048	65159	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs581617	6:116775794-116775794	-113095	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs1334663	6:116946687-116946687	57798	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1761861	6:116945637-116945637	56748	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs12207940	6:117080871-117080871	191982	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs339338	6:116893543-116893543	4654	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs339344	6:116896787-116896787	7898	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs535564065	6:116642117-116642117	-246772	intron_variant	0.054692	0.999962		No trait reported	Ensembl
+rs12214979	6:117124671-117124671	235782	intergenic_variant	0.062426	0.798850		No trait reported	Ensembl
+rs35643068	6:116964554-116964558	75665	intergenic_variant	0.367614	0.622490		No trait reported	Ensembl
+rs2785930	6:116777363-116777363	-111526	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs6909797	6:116817019-116817019	-71870	intron_variant	0.173317	0.999968		No trait reported	Ensembl
+rs7754941	6:116801354-116801354	-87535	intron_variant	0.173317	0.999968		No trait reported	Ensembl
+rs149431339	6:116903658-116903668	14769	intron_variant	0.317471	0.999997		No trait reported	Ensembl
+rs376060962	6:116944892-116944893	56003	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1761863	6:116945086-116945086	56197	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs339322	6:116872193-116872193	-16696	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs114959738	6:116813453-116813453	-75436	intron_variant	0.173317	0.999968		No trait reported	Ensembl
+rs56836884	6:116762500-116762503	-126389	intron_variant	0.192888	0.692759		No trait reported	Ensembl
+rs62424445	6:116777382-116777382	-111507	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs62424464	6:116935362-116935362	46473	intergenic_variant	0.234594	0.999989		No trait reported	Ensembl
+rs1413735	6:116952933-116952933	64044	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs201775380	6:116821968-116821968	-66921	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs9400964	6:116823645-116823645	-65244	intron_variant	0.213289	0.822709		No trait reported	Ensembl
+rs12203325	6:117097876-117097876	208987	intergenic_variant	0.151827	0.611777		No trait reported	Ensembl
+rs945080	6:116904180-116904180	15291	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs616719	6:116779146-116779146	-109743	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs78086488	6:116939767-116939767	50878	intergenic_variant	0.126621	0.999995		No trait reported	Ensembl
+rs193122295	6:117108279-117108279	219390	intergenic_variant	0.054692	0.999962		No trait reported	Ensembl
+rs587174	6:116934397-116934397	45508	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs10655223	6:116935567-116935567	46678	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1334667	6:116943550-116943550	54661	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs4946204	6:116923838-116923838	34949	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs35832924	6:116987444-116987444	98555	intergenic_variant	0.197071	0.999988		No trait reported	Ensembl
+rs12201798	6:117125004-117125004	236115	intergenic_variant	0.151491	0.585084		No trait reported	Ensembl
+rs688961	6:116767917-116767917	-120972	intergenic_variant	0.206354	0.818337		No trait reported	Ensembl
+rs199770284	6:116800215-116800231	-88674	intron_variant	0.054695	0.999996		No trait reported	Ensembl
+rs339303	6:116855528-116855528	-33361	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs113827639	6:116959662-116959662	70773	intergenic_variant	0.126621	0.999995		No trait reported	Ensembl
+rs1741679	6:116955477-116955477	66588	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs9400976	6:116937869-116937869	48980	intergenic_variant	0.294570	0.999994		No trait reported	Ensembl
+rs553058	6:117053814-117053814	164925	intergenic_variant	0.161553	0.916876		No trait reported	Ensembl
+rs630434	6:116932876-116932876	43987	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs597237	6:116775323-116775323	-113566	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs1117046	6:116815815-116815815	-73074	intron_variant	0.213289	0.822709		No trait reported	Ensembl
+rs200816531	6:116821947-116821947	-66942	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs1321374	6:116958491-116958491	69602	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs9372473	6:116908126-116908126	19237	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs2180621	6:116932446-116932446	43557	intergenic_variant	0.234594	0.999989		No trait reported	Ensembl
+rs10692562	6:116782985-116782984	-105904	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs141130175	6:116901365-116901364	12476	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs607372	6:116834766-116834766	-54123	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs112380430	6:116827307-116827307	-61582	intron_variant	0.054695	0.999996		No trait reported	Ensembl
+rs12191922	6:117098708-117098708	209819	intergenic_variant	0.170908	0.664054		No trait reported	Ensembl
+rs9400968	6:116889443-116889443	554	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs200132047	6:117099472-117099475	210583	intergenic_variant	0.062096	0.744911		No trait reported	Ensembl
+rs1741675	6:116957398-116957398	68509	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs339312	6:116857525-116857525	-31364	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs1853079	6:116951785-116951785	62896	intergenic_variant	0.097796	0.999868		No trait reported	Ensembl
+rs168127	6:116869579-116869579	-19310	intergenic_variant	0.519172	0.868189		No trait reported	Ensembl
+rs11414223	6:116943079-116943082	54190	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs74996370	6:116881116-116881116	-7773	intron_variant	0.082972	0.999977		No trait reported	Ensembl
+rs1334657	6:116949044-116949044	60155	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs339298	6:116900904-116900904	12015	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs9387439	6:116939076-116939076	50187	intergenic_variant	0.294570	0.999994		No trait reported	Ensembl
+rs199914768	6:116886772-116886780	-2117	intron_variant	0.054696	0.999998		No trait reported	Ensembl
+rs1406983	6:116948196-116948196	59307	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs2750418	6:116938012-116938012	49123	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs55915982	6:116936419-116936419	47530	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs9384990	6:116805778-116805778	-83111	intron_variant	0.213289	0.822709		No trait reported	Ensembl
+rs1321371	6:116914493-116914493	25604	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs339297	6:116900379-116900379	11490	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs768581	6:116956809-116956809	67920	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs5879386	6:116763777-116763793	-125112	intron_variant	0.152530	0.827344		No trait reported	Ensembl
+rs686708	6:116770520-116770520	-118369	intergenic_variant	0.192888	0.692759		No trait reported	Ensembl
+rs9374627	6:116937894-116937894	49005	intergenic_variant	1.000000	1.000000		No trait reported	Ensembl
+rs9489040	6:116810577-116810577	-78312	intron_variant	0.200974	0.864485		No trait reported	Ensembl
+rs643943	6:116930928-116930928	42039	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs4946205	6:116924226-116924226	35337	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs62424440	6:116774446-116774446	-114443	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs693602	6:116764621-116764621	-124268	intron_variant	0.192888	0.692759		No trait reported	Ensembl
+rs1334664	6:116944658-116944658	55769	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs595698	6:116928221-116928221	39332	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs17078406	6:116835950-116835950	-52939	intergenic_variant	0.550290	0.957556		No trait reported	Ensembl
+rs1741681	6:116954626-116954626	65737	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs673065	6:116926095-116926095	37206	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs12192034	6:117099081-117099081	210192	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs17175	6:116950146-116950146	61257	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs783648	6:116962292-116962292	73403	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1741683	6:116954239-116954239	65350	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1334668	6:116942560-116942560	53671	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1512657	6:116796465-116796465	-92424	intron_variant	0.844650	0.970531		No trait reported	Ensembl
+rs2210668	6:116904505-116904505	15616	intron_variant	0.155611	0.999951		No trait reported	Ensembl
+rs72963945	6:116798415-116798415	-90474	intron_variant	0.300486	0.999995		No trait reported	Ensembl
+rs5879392	6:116896708-116896719	7819	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs1334665	6:116944186-116944186	55297	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs768582	6:116957055-116957055	68166	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs7760125	6:116802228-116802228	-86661	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs62426707	6:117057008-117057008	168119	intergenic_variant	0.068754	0.999982		No trait reported	Ensembl
+rs1884834	6:116960105-116960105	71216	intergenic_variant	0.182592	0.999974		No trait reported	Ensembl
+rs11153643	6:117013933-117013933	125044	intergenic_variant	0.387570	0.999996		No trait reported	Ensembl
+rs654971	6:116898892-116898892	10003	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs9400959	6:116812471-116812471	-76418	intron_variant	0.844650	0.970531		No trait reported	Ensembl
+rs339323	6:116872349-116872349	-16540	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs783649	6:116962219-116962219	73330	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs200362577	6:116921656-116921670	32767	intron_variant	0.232113	0.572678		No trait reported	Ensembl
+rs62424878	6:117093432-117093432	204543	intergenic_variant	0.062096	0.744911		No trait reported	Ensembl
+rs1741661	6:116939846-116939846	50957	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs5879391	6:116896598-116896599	7709	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs1741687	6:116952850-116952850	63961	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs442025	6:116892447-116892447	3558	intron_variant	0.155611	0.999951		No trait reported	Ensembl
+rs339301	6:116903140-116903140	14251	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs1741659	6:116940174-116940174	51285	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs13195205	6:116838379-116838379	-50510	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs11361585	6:116930364-116930367	41475	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs630458	6:116932893-116932893	44004	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs596616	6:116774799-116774799	-114090	intergenic_variant	0.417575	0.853646		No trait reported	Ensembl
+rs6901971	6:116793240-116793240	-95649	missense_variant	0.844650	0.970531		No trait reported	Ensembl
+rs11343356	6:116913208-116913209	24319	intron_variant	0.322231	0.999990		No trait reported	Ensembl
+rs590991	6:116761419-116761419	-127470	intron_variant	0.192888	0.692759		No trait reported	Ensembl
+rs783651	6:116961798-116961798	72909	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs9400969	6:116908092-116908092	19203	intron_variant	0.315115	0.999992		No trait reported	Ensembl
+rs34428622	6:116878871-116878876	-10018	intron_variant	0.155611	0.999951		No trait reported	Ensembl
+rs339317	6:116866295-116866295	-22594	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs339327	6:116886519-116886519	-2370	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs339310	6:116857220-116857220	-31669	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs71570828	6:116903049-116903049	14160	intron_variant	0.111900	0.999971		No trait reported	Ensembl
+rs35373460	6:116829977-116829991	-58912	intergenic_variant	0.168788	0.999965		No trait reported	Ensembl
+rs7755357	6:116954366-116954366	65477	intergenic_variant	0.347556	0.597394		No trait reported	Ensembl
+rs17078838	6:117136144-117136144	247255	intron_variant	0.151491	0.585084		No trait reported	Ensembl
+rs783650	6:116962129-116962129	73240	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs11758752	6:116840033-116840033	-48856	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs1741658	6:116941059-116941059	52170	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1618533	6:116946347-116946347	57458	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs9374624	6:116824674-116824674	-64215	intron_variant	0.136876	0.823046		No trait reported	Ensembl
+rs67043069	6:117074772-117074772	185883	intergenic_variant	0.053494	0.999110		No trait reported	Ensembl
+rs591794	6:116767855-116767855	-121034	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs669017	6:116772177-116772177	-116712	intergenic_variant	0.721173	0.935951		No trait reported	Ensembl
+rs1398404	6:116805182-116805182	-83707	intron_variant	0.213289	0.822709		No trait reported	Ensembl
+rs339336	6:116893085-116893085	4196	intron_variant	0.155611	0.999951		No trait reported	Ensembl
+rs145642121	6:117111118-117111118	222229	intergenic_variant	0.054696	0.999998		No trait reported	Ensembl
+rs80011419	6:116772288-116772288	-116601	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs592669	6:116769781-116769781	-119108	intergenic_variant	0.192888	0.692759		No trait reported	Ensembl
+rs1406984	6:116948105-116948105	59216	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs619307	6:116932702-116932702	43813	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs13196904	6:116873733-116873733	-15156	intergenic_variant	0.173317	0.999968		No trait reported	Ensembl
+rs10644116	6:116778929-116778940	-109960	intergenic_variant	0.522908	0.742419		No trait reported	Ensembl
+rs7756165	6:116823762-116823762	-65127	intron_variant	0.844650	0.970531		No trait reported	Ensembl
+rs9384991	6:116956469-116956469	67580	intergenic_variant	0.142105	0.581686		No trait reported	Ensembl
+rs5024230	6:116947320-116947320	58431	intergenic_variant	0.600153	0.999999		No trait reported	GWAS
+rs7758399	6:117133623-117133623	244734	intron_variant	0.151491	0.585084		No trait reported	Ensembl
+rs200419799	6:117098209-117098216	209320	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs339347	6:116898361-116898361	9472	intron_variant	0.642313	0.999995		No trait reported	Ensembl
+rs4945569	6:116961153-116961153	72264	intergenic_variant	0.423979	0.999999		No trait reported	Ensembl
+rs1884833	6:116930113-116930113	41224	intron_variant	0.234594	0.999989		No trait reported	Ensembl
+rs600928	6:116791567-116791567	-97322	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs783647	6:116964479-116964479	75590	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1741660	6:116939906-116939906	51017	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs62424438	6:116771614-116771614	-117275	intergenic_variant	0.054695	0.999996		No trait reported	Ensembl
+rs9400962	6:116815420-116815420	-73469	intron_variant	0.140044	0.822274		No trait reported	Ensembl
+rs12209154	6:117084671-117084671	195782	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs35693793	6:116837290-116837300	-51599	intergenic_variant	0.176314	0.715450		No trait reported	Ensembl
+rs1084813	6:116776174-116776174	-112715	intergenic_variant	0.417575	0.853646		No trait reported	Ensembl
+rs150218857	6:116780808-116780818	-108081	intergenic_variant	0.818504	0.942227		No trait reported	Ensembl
+rs1334656	6:116949963-116949963	61074	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs339330	6:116888327-116888327	-562	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs2210715	6:116935765-116935765	46876	intergenic_variant	0.287977	0.999993		No trait reported	Ensembl
+rs80029390	6:116655620-116655620	-233269	intron_variant	0.054696	0.999998		No trait reported	Ensembl
+rs339354	6:116881906-116881906	-6983	intron_variant	0.155611	0.999951		No trait reported	Ensembl
+rs535184318	6:116890043-116890045	1154	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs7761566	6:116797181-116797181	-91708	intron_variant	0.134661	0.893170		No trait reported	Ensembl
+rs88520	6:116860503-116860503	-28386	intergenic_variant	0.844650	0.970531		No trait reported	Ensembl
+rs140879610	6:116993053-116993053	104164	intergenic_variant	0.054692	0.999962		No trait reported	Ensembl
+rs339360	6:116839709-116839709	-49180	intergenic_variant	0.136876	0.823046		No trait reported	Ensembl
+rs1741688	6:116952282-116952282	63393	intergenic_variant	0.367614	0.622490		No trait reported	Ensembl
+rs11320531	6:116935541-116935542	46652	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs78781268	6:116891037-116891037	2148	intron_variant	0.097357	0.999992		No trait reported	Ensembl
+rs12196894	6:117099638-117099638	210749	intergenic_variant	0.156610	0.650841		No trait reported	Ensembl
+rs657963	6:116930088-116930088	41199	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs594785	6:116928038-116928038	39149	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs619756	6:116761733-116761733	-127156	intron_variant	0.151767	0.786943		No trait reported	Ensembl
+rs610424	6:116891095-116891095	2206	intron_variant	1.000000	1.000000		No trait reported	Ensembl
+rs643550	6:116930973-116930973	42084	intron_variant	0.621078	0.999999		No trait reported	Ensembl
+rs6914581	6:116907753-116907753	18864	intron_variant	0.087627	0.999878		No trait reported	Ensembl
+rs1761865	6:116944997-116944997	56108	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs77286673	6:116785938-116785938	-102951	intergenic_variant	0.126616	0.999976		No trait reported	Ensembl
+rs1761867	6:116944395-116944395	55506	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs1761842	6:116954253-116954253	65364	intergenic_variant	0.621078	0.999999		No trait reported	Ensembl
+rs682726	6:116783812-116783812	-105077	intergenic_variant	0.721173	0.935951	Prostate Cancer;Prostate cancer late onset	GWAS Catalog trait	GWAS
+rs1761880	6:116938614-116938614	49725	intergenic_variant	1.000000	1.000000	Fasting Glucose	GWAS Catalog trait	GWAS
+rs631089	6:116931509-116931509	42620	3_prime_UTR_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs6936629	6:116917978-116917978	29089	intron_variant	1.000000	1.000000	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs12201457	6:117009014-117009014	120125	non_coding_transcript_exon_variant	0.387570	0.999996	Height	GWAS Catalog trait	GWAS
+rs9400974	6:116937771-116937771	48882	intergenic_variant	1.000000	1.000000	Prostate Cancer;Prostate cancer late onset;SCG2 protein levels	GWAS Catalog trait	GWAS
+rs434499	6:116892451-116892451	3562	intron_variant	1.000000	1.000000	Prostate Cancer	GWAS Catalog trait	GWAS
+rs339334	6:116891526-116891526	2637	intron_variant	1.000000	1.000000	Prostate Cancer;Prostate Cancer;Prostate Cancer	GWAS Catalog trait	GWAS
+rs339328	6:116887346-116887346	-1543	intron_variant	1.000000	1.000000	Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate Cancer	GWAS Catalog trait	GWAS
+rs1631116	6:116938539-116938539	49650	intergenic_variant	0.847376	0.999998	Eosinophill count UKB data field 30150	No mapped ontology trait	GWAS
+rs58314080	6:116780969-116780980	-107920	intergenic_variant	0.314897	0.828618	Apolipoprotein A levels UKB data field 30630	No mapped ontology trait	GWAS
+rs339304	6:116855565-116855565	-33324	intergenic_variant	0.519172	0.868189	Prostate Cancer;Prostate cancer late onset	GWAS Catalog trait	GWAS
+rs4946198	6:116855436-116855436	-33453	intergenic_variant	0.138944	0.999926	Drinks per week	No mapped ontology trait	GWAS
+rs1321366	6:116919430-116919430	30541	intron_variant	1.000000	1.000000	ClinVar: phenotype not specified;Inflammatory bowel disease	No mapped ontology trait	GWAS
+rs7770158	6:116923211-116923211	34322	synonymous_variant	0.621078	0.999999	ClinVar: phenotype not specified;ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs35622115	6:116929223-116929223	40334	intron_variant	0.234594	0.999989	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs339364	6:116850756-116850756	-38133	intergenic_variant	0.050699	0.999768	Physical function baseline	No mapped ontology trait	GWAS
+rs339353	6:116881312-116881312	-7577	intron_variant	1.000000	1.000000	Cancer of prostate PheCode 185;Cancer of prostate PheCode 185	GWAS Catalog trait	GWAS
+rs339340	6:116893951-116893951	5062	intron_variant	1.000000	1.000000	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs597688	6:116928684-116928684	39795	intron_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs674621	6:116935855-116935855	46966	intergenic_variant	1.000000	1.000000	Chronic obstructive pulmonary disease	GWAS Catalog trait	GWAS
+rs1741663	6:116939616-116939616	50727	intergenic_variant	1.000000	1.000000	Eosinophil count;Secretogranin-1 levels	Hematological measurement	GWAS
+rs13213246	6:116917923-116917923	29034	intron_variant	0.234594	0.999989	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs7774506	6:116923513-116923513	34624	intron_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs339357	6:116877128-116877128	-11761	regulatory_region_variant	0.136876	0.823046	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs2785929	6:116777359-116777359	-111530	intergenic_variant	0.721173	0.935951	Prostate Cancer	GWAS Catalog trait	GWAS
+rs17208849	6:116929139-116929139	40250	intron_variant	0.234594	0.999989	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs339342	6:116894962-116894962	6073	intron_variant	0.087627	0.999878	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs4946206	6:116925556-116925556	36667	missense_variant	0.621078	0.999999	ClinVar: phenotype not specified;ClinVar: phenotype not specified;ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs34335008	6:116882570-116882582	-6319	intron_variant	0.705187	0.999994	ClinVar: phenotype not specified;ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs339321	6:116871027-116871027	-17862	intergenic_variant	0.844650	0.970531	Prostate Cancer	GWAS Catalog trait	GWAS
+rs56234303	6:116936409-116936415	47520	intergenic_variant	1.000000	1.000000	Eosinophil count	Hematological measurement	GWAS
+rs1741676	6:116956468-116956468	67579	intergenic_variant	0.621078	0.999999	Fasting plasma glucose	GWAS Catalog trait	GWAS
+rs12201912	6:116908643-116908643	19754	intron_variant	1.000000	1.000000	Lung function FEV1/FVC	Other measurement	GWAS
+rs639646	6:116931178-116931178	42289	intron_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs1406982	6:116915690-116915690	26801	intron_variant	1.000000	1.000000	Apolipoprotein A1 levels	Cardiovascular measurement	GWAS
+rs339325	6:116884230-116884230	-4659	intron_variant	0.104817	0.999899	Metabolite levels	GWAS Catalog trait	GWAS
+rs6901250	6:116792862-116792862	-96027	synonymous_variant	0.134661	0.893170	C-reactive protein levels	Inflammatory measurement	GWAS
+rs9489067	6:116925266-116925266	36377	intron_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs339299	6:116900999-116900999	12110	intron_variant	0.642313	0.999995	Forced expiratory volume baseline	No mapped ontology trait	GWAS
+rs1741652	6:116943827-116943827	54938	intergenic_variant	0.621078	0.999999	Type 2 diabetes or prostate cancer pleiotropy	No mapped ontology trait	GWAS
+rs1761832	6:116959271-116959271	70382	intergenic_variant	0.621078	0.999999	Fasting blood glucose;Promotilin levels	GWAS Catalog trait	GWAS
+rs639170	6:116931084-116931084	42195	intron_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs6907088	6:116937511-116937511	48622	intergenic_variant	1.000000	1.000000	Lung function FEV1	Other measurement	GWAS
+rs2184343	6:116916421-116916421	27532	intron_variant	0.087627	0.999878	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs7766085	6:116797524-116797524	-91365	intron_variant	0.550290	0.957556	Prostate Cancer;Prostate cancer late onset	GWAS Catalog trait	GWAS
+rs1567252	6:117094336-117094336	205447	intergenic_variant	0.170908	0.664054	Height	GWAS Catalog trait	GWAS
+rs596732	6:116928462-116928462	39573	intron_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs13199826	6:116879607-116879607	-9282	intron_variant	0.315115	0.999992	Cognitive performance visuoconstruction	No mapped ontology trait	GWAS
+rs526318	6:117070716-117070716	181827	intergenic_variant	0.059023	0.379025	Attention deficit hyperactivity disorder childhood	GWAS Catalog trait	GWAS
+rs1040775	6:116919817-116919817	30928	intron_variant	0.155611	0.999951	Alzheimer's disease polygenic risk score upper quantile vs lower quantile	No mapped ontology trait	GWAS
+rs1321372	6:116916361-116916361	27472	intron_variant	1.000000	1.000000	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs630695	6:116931596-116931596	42707	3_prime_UTR_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs611349	6:116927055-116927055	38166	synonymous_variant	0.621078	0.999999	ClinVar: phenotype not specified;ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs339308	6:116857025-116857025	-31864	intergenic_variant	0.050699	0.999768	Height baseline	Other measurement	GWAS
+rs673055	6:116929019-116929019	40130	intron_variant	0.621078	0.999999	Blood glucose levels;ClinVar: phenotype not specified	No mapped ontology trait	GWAS
+rs945134	6:116960016-116960016	71127	intergenic_variant	0.600153	0.999999	Random glucose levels;Random glucose levels	No mapped ontology trait	GWAS
+rs783653	6:116960952-116960952	72063	intergenic_variant	0.097796	0.999868	Serum total protein levels	Hematological measurement	GWAS
+rs2008540	6:116920041-116920041	31152	intron_variant	0.087627	0.999878	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs661894	6:116929224-116929224	40335	intron_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs34459606	6:116919563-116919568	30674	intron_variant	0.315115	0.999992	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs665401	6:116936380-116936380	47491	intergenic_variant	1.000000	1.000000	CHGB protein levels;Neutrophil percentage of granulocytes	No mapped ontology trait	GWAS
+rs783646	6:116965057-116965057	76168	intergenic_variant	0.621078	0.999999	Eosinophil count	Hematological measurement	GWAS
+rs10872150	6:116927796-116927796	38907	intron_variant	0.308136	0.999994	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs67292089	6:116925414-116925419	36525	intron_variant	0.308136	0.999994	Hypoplastic pancreas-intestinal atresia-hypoplastic gallbalder syndrome	GWAS Catalog trait	Ensembl
+rs664846	6:116936532-116936532	47643	intergenic_variant	1.000000	1.000000	Creatinine levels;Eosinophil count;Eosinophil percentage of white cells	GWAS Catalog trait	GWAS
+rs643474	6:116931034-116931034	42145	intron_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs9400975	6:116937785-116937785	48896	intergenic_variant	1.000000	1.000000	Eosinophill percentage UKB data field 30210;Headache or fasting glucose levels	No mapped ontology trait	GWAS
+rs339326	6:116885232-116885232	-3657	intron_variant	1.000000	1.000000	Prostate Cancer	GWAS Catalog trait	GWAS
+rs1406980	6:116894217-116894217	5328	intron_variant	0.315115	0.999992	ClinVar: phenotype not specified;Prostate Cancer;Prostate cancer late onset	No mapped ontology trait	GWAS
+rs1761870	6:116943822-116943822	54933	intergenic_variant	0.621078	0.999999	Diastolic blood pressure	Cardiovascular measurement	GWAS
+rs9489066	6:116918336-116918336	29447	intron_variant	1.000000	1.000000	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs71570826	6:116856326-116856326	-32563	intergenic_variant	0.092269	0.807485	Forced expiratory volume baseline;Physical function baseline	No mapped ontology trait	GWAS
+rs11754683	6:116878228-116878228	-10661	intron_variant	0.168791	0.999974	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs173089	6:116895503-116895503	6614	intron_variant	0.087627	0.999878	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs72963976	6:116861386-116861386	-27503	intergenic_variant	0.317471	0.999997	Height	GWAS Catalog trait	GWAS
+rs1741684	6:116953836-116953836	64947	intergenic_variant	0.621078	0.999999	Glucose levels UKB data field 30740;Neutrophil percentage of white cells	No mapped ontology trait	GWAS
+rs12207591	6:117119114-117119114	230225	intergenic_variant	0.151491	0.585084	Height baseline	Other measurement	GWAS
+rs688949	6:116927769-116927769	38880	intron_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs339339	6:116893703-116893703	4814	intron_variant	0.087627	0.999878	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs419400	6:116877184-116877184	-11705	regulatory_region_variant	0.136876	0.823046	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs1406981	6:116948478-116948478	59589	intergenic_variant	0.367614	0.622490	Fasting Glucose	GWAS Catalog trait	GWAS
+rs9481676	6:116855095-116855095	-33794	intergenic_variant	0.844650	0.970531	Elevated prostate specific antigen [PSA] PheCode 796;Elevated prostate specific antigen [PSA] PheCode 796	No mapped ontology trait	GWAS
+rs9489073	6:116958741-116958741	69852	intergenic_variant	0.621078	0.999999	Diastolic blood pressure;Pulse pressure	Cardiovascular measurement	GWAS
+rs636252	6:116836611-116836611	-52278	intergenic_variant	0.213289	0.822709	Offspring birth weight	Body measurement	GWAS
+rs1406985	6:116948095-116948095	59206	intergenic_variant	0.621078	0.999999	Fasting blood glucose	GWAS Catalog trait	GWAS
+rs12202378	6:116920858-116920858	31969	intron_variant	1.000000	1.000000	Prostate Cancer;Prostate Cancer	GWAS Catalog trait	GWAS
+rs561114	6:116789785-116789785	-99104	intergenic_variant	0.661634	0.856936	Prostate Cancer;Prostate cancer late onset	GWAS Catalog trait	GWAS
+rs339351	6:116879271-116879271	-9618	intron_variant	1.000000	1.000000	Cancer of prostate PheCode 185;Cancer pleiotropy;Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate Cancer;Prostate Cancer	GWAS Catalog trait	GWAS
+rs676152	6:116926744-116926744	37855	intron_variant	0.621078	0.999999	ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs10670873	6:116943023-116943027	54134	intergenic_variant	0.621078	0.999999	MLN protein levels	Other measurement	GWAS
+rs630045	6:116878627-116878627	-10262	intron_variant	1.000000	1.000000	Prostate Cancer	GWAS Catalog trait	GWAS
+rs1741672	6:116959149-116959149	70260	intergenic_variant	0.621078	0.999999	Glucose levels	Other measurement	GWAS
+rs7764347	6:116922097-116922097	33208	synonymous_variant	0.621078	0.999999	ClinVar: phenotype not specified;ClinVar: phenotype not specified	No mapped ontology trait	Ensembl
+rs1761875	6:116942126-116942126	53237	intergenic_variant	0.621078	0.999999	Eosinophil count	Hematological measurement	GWAS
+rs675495	6:116936036-116936036	47147	intergenic_variant	1.000000	1.000000	Chronic obstructive pulmonary disease liability machine learning-based score	No mapped ontology trait	GWAS
