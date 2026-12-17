@@ -28,7 +28,7 @@ the scripts.
 
 CPU and memory limits for the nf-core pipelines are set in
 `resources/nextflow.config` and `THREADS` in `resources/project.cfg`. The
-example values (24 CPUs, 700 GB maximum memory) are those of the example run;
+example values (8 CPUs, 32 GB maximum memory) are those of the example run;
 set them to the resources of your computer.
 
 ## Quick start (example data)
