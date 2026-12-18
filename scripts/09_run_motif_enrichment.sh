@@ -91,7 +91,7 @@ sea --p "${OUT}/DHT_specific.center200.fa" \
     --n "${OUT}/DHT_vehicle_shared.center200.fa" \
     --m "${JASPAR_MEME}" \
     --align center --thresh "${SEA_EVALUE}" \
-    --oc "${SEA_OUT}"
+    --text "${SEA_OUT}"
 
 SEA_TSV="${SEA_OUT}/sea.tsv"
 [[ -s "${SEA_TSV}" ]] || { echo "FATAL: SEA did not create ${SEA_TSV}" >&2; exit 1; }
